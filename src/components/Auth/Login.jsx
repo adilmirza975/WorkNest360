@@ -4,7 +4,7 @@ const Login = () => {
   return (
     <div className="flex h-screen w-screen items-center justify-center bg-gradient-to-b from-black via-gray-900 to-black">
       {/* Glassmorphic container */}
-      <div className="border-2 border-gray-700 py-20 px-8 rounded-2xl bg-black/30 backdrop-blur-lg shadow-xl">
+      <div className="border-2 border-gray-700 py-20 px-8  rounded-2xl bg-black/30 backdrop-blur-lg shadow-xl">
         <form className="flex flex-col items-center justify-center gap-6 w-96">
           
           <h1 className="text-white text-3xl font-semibold mb-6">LOGIN</h1>
